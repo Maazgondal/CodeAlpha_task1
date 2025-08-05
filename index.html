@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impressive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Image Gallery</h1>
+            <p>A demonstration of modern web design techniques</p>
+        </header>
+
+        <div class="filter-buttons">
+            <button class="filter-button active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="nature">Nature</button>
+            <button class="filter-button" data-filter="city">City</button>
+            <button class="filter-button" data-filter="food">Food</button>
+        </div>
+
+        <div class="image-gallery">
+            <!-- Nature Images -->
+            <div class="image-card" data-category="nature">
+                <img src="https://picsum.photos/id/10/400/300" alt="Nature Image 1">
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="https://picsum.photos/id/11/400/300" alt="Nature Image 2">
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="https://picsum.photos/id/12/400/300" alt="Nature Image 3">
+            </div>
+
+            <!-- City Images -->
+            <div class="image-card" data-category="city">
+                <img src="https://picsum.photos/id/101/400/300" alt="City Image 1">
+            </div>
+            <div class="image-card" data-category="city">
+                <img src="https://picsum.photos/id/102/400/300" alt="City Image 2">
+            </div>
+            <div class="image-card" data-category="city">
+                <img src="https://picsum.photos/id/103/400/300" alt="City Image 3">
+            </div>
+
+            <!-- Food Images (Updated) -->
+            <div class="image-card" data-category="food">
+                <img src="https://picsum.photos/id/305/400/300" alt="A cup of coffee">
+            </div>
+            <div class="image-card" data-category="food">
+                <img src="https://picsum.photos/id/312/400/300" alt="Breakfast toast">
+            </div>
+            <div class="image-card" data-category="food">
+                <img src="https://picsum.photos/id/431/400/300" alt="Cupcakes">
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Structure -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="close-button">&times;</button>
+            <img src="" class="lightbox-img" alt="Lightbox Image">
+            <button class="prev-button">&lt;</button>
+            <button class="next-button">&gt;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
